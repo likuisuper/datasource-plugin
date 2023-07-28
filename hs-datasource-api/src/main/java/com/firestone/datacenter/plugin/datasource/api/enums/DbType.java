@@ -10,9 +10,9 @@ public enum DbType {
 
     HIVE("hive"),
 
-    HIVE_HA("hive_ha"),
+    ORACLE("oracle"),
 
-    ORACLE("oracle")
+    POSTGRESQL("postgresql")
     ;
     private final String code;
 

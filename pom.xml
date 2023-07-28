@@ -20,6 +20,7 @@
         <module>hs-datasource-mysql</module>
         <module>hs-datasource-hive</module>
         <module>hs-datasource-oracle</module>
+        <module>hs-datasource-postgresql</module>
     </modules>
 
     <properties>

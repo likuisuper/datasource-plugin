@@ -25,6 +25,7 @@ public class DataSourcePluginConstants {
     public static final String JDBC_HIVE_2 = "jdbc:hive2://";
     public static final String JDBC_ORACLE_SID = "jdbc:oracle:thin:@";
     public static final String JDBC_ORACLE_SERVICE_NAME = "jdbc:oracle:thin:@//";
+    public static final String JDBC_POSTGRESQL = "jdbc:postgresql://";
 
     /**
      * driver
@@ -33,6 +34,7 @@ public class DataSourcePluginConstants {
     public static final String COM_MYSQL_JDBC_DRIVER = "com.mysql.jdbc.Driver";
     public static final String ORG_APACHE_HIVE_JDBC_HIVE_DRIVER = "org.apache.hive.jdbc.HiveDriver";
     public static final String COM_ORACLE_JDBC_DRIVER = "oracle.jdbc.OracleDriver";
+    public static final String ORG_POSTGRESQL_DRIVER = "org.postgresql.Driver";
 
 
     /**
@@ -41,4 +43,5 @@ public class DataSourcePluginConstants {
     public static final String MYSQL_VALIDATION_QUERY = "select 1";
     public static final String HIVE_VALIDATION_QUERY = "select 1";
     public static final String ORACLE_VALIDATION_QUERY = "select 1 from dual";
+    public static final String POSTGRESQL_VALIDATION_QUERY = "select version()";
 }
