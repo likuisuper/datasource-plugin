@@ -29,6 +29,8 @@ public abstract class BaseDataSourceParamDTO implements Serializable {
 
     protected Map<String, String> other;
 
+    protected Boolean ssl;
+
     public Integer getId() {
         return id;
     }
@@ -99,6 +101,14 @@ public abstract class BaseDataSourceParamDTO implements Serializable {
 
     public void setOther(Map<String, String> other) {
         this.other = other;
+    }
+
+    public Boolean getSsl() {
+        return ssl;
+    }
+
+    public void setSsl(Boolean ssl) {
+        this.ssl = ssl;
     }
 
     public abstract DbType getType();

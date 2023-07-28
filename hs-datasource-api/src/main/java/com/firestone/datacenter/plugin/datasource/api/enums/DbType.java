@@ -10,7 +10,9 @@ public enum DbType {
 
     HIVE("hive"),
 
-    HIVE_HA("hive_ha")
+    HIVE_HA("hive_ha"),
+
+    ORACLE("oracle")
     ;
     private final String code;
 

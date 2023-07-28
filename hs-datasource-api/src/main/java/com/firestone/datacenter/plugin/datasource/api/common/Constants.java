@@ -18,6 +18,11 @@ public final class Constants {
     public static final String SINGLE_SLASH = "/";
 
     /**
+     * AT SIGN
+     */
+    public static final String AT_SIGN = "@";
+
+    /**
      * datasource encryption salt
      */
     public static final String DATASOURCE_ENCRYPTION_SALT_DEFAULT = "!@#$%^&*";

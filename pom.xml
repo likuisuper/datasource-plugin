@@ -19,6 +19,7 @@
         <module>hs-datasource-api</module>
         <module>hs-datasource-mysql</module>
         <module>hs-datasource-hive</module>
+        <module>hs-datasource-oracle</module>
     </modules>
 
     <properties>
