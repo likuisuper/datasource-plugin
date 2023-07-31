@@ -14,7 +14,11 @@ public enum DbType {
 
     POSTGRESQL("postgresql"),
 
-    SQLSERVER("sqlserver")
+    SQLSERVER("sqlserver"),
+
+    KINGBASE("kingbase"),
+
+    DM("dm")
     ;
     private final String code;
 

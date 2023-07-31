@@ -3,7 +3,9 @@
   <component name="Encoding">
     <file url="file://$PROJECT_DIR$/hs-datasource-api/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hs-datasource-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hs-datasource-dm/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hs-datasource-hive/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hs-datasource-kingbase/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hs-datasource-mysql/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hs-datasource-oracle/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hs-datasource-postgresql/src/main/java" charset="UTF-8" />

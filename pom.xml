@@ -22,6 +22,8 @@
         <module>hs-datasource-oracle</module>
         <module>hs-datasource-postgresql</module>
         <module>hs-datasource-sqlserver</module>
+        <module>hs-datasource-kingbase</module>
+        <module>hs-datasource-dm</module>
     </modules>
 
     <properties>
