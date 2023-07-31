@@ -36,7 +36,7 @@ public class JDBCDataSourceProvider {
         if (Objects.nonNull(param.getProps())) {
             param.getProps().forEach(dataSource::addDataSourceProperty);
         }
-        dataSource.setConnectionTimeout(Duration.ofSeconds(Constants.CONNECTION_TIME_OUT).toMillis());
+        dataSource.setConnectionTimeout(Duration.ofSeconds(param.getConnectionTimeout()).toMillis());
         log.info("Creating HikariDataSource pool success.");
         return dataSource;
     }

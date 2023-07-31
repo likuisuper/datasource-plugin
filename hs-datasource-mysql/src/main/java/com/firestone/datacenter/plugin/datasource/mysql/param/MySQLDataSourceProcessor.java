@@ -88,14 +88,11 @@ public class MySQLDataSourceProcessor extends AbstractDataSourceProcessor {
 
         MySQLConnectionParam mysqlConnectionParam = new MySQLConnectionParam();
         mysqlConnectionParam.setJdbcUrl(address);
-        mysqlConnectionParam.setDatabase(mysqlDatasourceParam.getDatabase());
         mysqlConnectionParam.setAddress(address);
-        mysqlConnectionParam.setUser(mysqlDatasourceParam.getUserName());
-        mysqlConnectionParam.setPassword(mysqlDatasourceParam.getPassword());
         mysqlConnectionParam.setDriverClassName(getDataSourceDriver());
         mysqlConnectionParam.setValidationQuery(getValidationQuery());
         mysqlConnectionParam.setOther(transformOther(mysqlDatasourceParam.getOther()));
-        mysqlConnectionParam.setProps(mysqlDatasourceParam.getOther());
+        commonParamHandler(mysqlConnectionParam, mysqlDatasourceParam);
 
         return mysqlConnectionParam;
     }

@@ -71,14 +71,11 @@ public class SQLServerDataSourceProcessor extends AbstractDataSourceProcessor {
 
         SQLServerConnectionParam sqlServerConnectionParam = new SQLServerConnectionParam();
         sqlServerConnectionParam.setAddress(address);
-        sqlServerConnectionParam.setDatabase(sqlServerParam.getDatabase());
         sqlServerConnectionParam.setJdbcUrl(jdbcUrl);
         sqlServerConnectionParam.setOther(transformOther(sqlServerParam.getOther()));
-        sqlServerConnectionParam.setUser(sqlServerParam.getUserName());
-        sqlServerConnectionParam.setPassword(PasswordUtils.encodePassword(sqlServerParam.getPassword()));
         sqlServerConnectionParam.setDriverClassName(getDataSourceDriver());
         sqlServerConnectionParam.setValidationQuery(getValidationQuery());
-        sqlServerConnectionParam.setProps(sqlServerParam.getOther());
+        commonParamHandler(sqlServerConnectionParam, sqlServerParam);
         return sqlServerConnectionParam;
     }
 

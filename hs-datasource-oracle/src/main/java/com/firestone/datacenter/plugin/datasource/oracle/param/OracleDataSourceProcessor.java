@@ -88,16 +88,13 @@ public class OracleDataSourceProcessor extends AbstractDataSourceProcessor {
             jdbcUrl = "jdbc:oracle:thin:@(DESCRIPTION=(ADDRESS=(PROTOCOL=TCPS)(HOST=" + oracleParam.getHost() + ")(PORT=" + oracleParam.getPort() + "))(CONNECT_DATA=(SERVICE_NAME=" + oracleParam.getServiceName() + ")))";
         }
         OracleConnectionParam oracleConnectionParam = new OracleConnectionParam();
-        oracleConnectionParam.setUser(oracleParam.getUserName());
-        oracleConnectionParam.setPassword(PasswordUtils.encodePassword(oracleParam.getPassword()));
         oracleConnectionParam.setAddress(address);
         oracleConnectionParam.setJdbcUrl(jdbcUrl);
-        oracleConnectionParam.setDatabase(oracleParam.getDatabase());
         oracleConnectionParam.setConnectType(oracleParam.getConnectType());
         oracleConnectionParam.setDriverClassName(getDataSourceDriver());
         oracleConnectionParam.setValidationQuery(getValidationQuery());
         oracleConnectionParam.setOther(transformOther(oracleParam.getOther()));
-        oracleConnectionParam.setProps(oracleParam.getOther());
+        commonParamHandler(oracleConnectionParam, oracleParam);
 
         return oracleConnectionParam;
     }

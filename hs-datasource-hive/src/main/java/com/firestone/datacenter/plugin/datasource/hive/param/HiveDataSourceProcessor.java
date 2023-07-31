@@ -93,15 +93,12 @@ public class HiveDataSourceProcessor extends AbstractDataSourceProcessor {
         }
 
         HiveConnectionParam hiveConnectionParam = new HiveConnectionParam();
-        hiveConnectionParam.setDatabase(hiveParam.getDatabase());
         hiveConnectionParam.setAddress(address.toString());
         hiveConnectionParam.setJdbcUrl(jdbcUrl);
-        hiveConnectionParam.setUser(hiveParam.getUserName());
-        hiveConnectionParam.setPassword(PasswordUtils.encodePassword(hiveParam.getPassword()));
         hiveConnectionParam.setDriverClassName(getDataSourceDriver());
         hiveConnectionParam.setValidationQuery(getValidationQuery());
         hiveConnectionParam.setOther(transformOther(hiveParam.getOther()));
-        hiveConnectionParam.setProps(hiveParam.getOther());
+        commonParamHandler(hiveConnectionParam, hiveParam);
         return hiveConnectionParam;
     }
 

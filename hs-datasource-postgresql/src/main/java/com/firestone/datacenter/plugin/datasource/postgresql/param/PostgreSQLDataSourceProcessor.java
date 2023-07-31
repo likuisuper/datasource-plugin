@@ -71,13 +71,10 @@ public class PostgreSQLDataSourceProcessor extends AbstractDataSourceProcessor {
         PostgreSQLConnectionParam postgreSqlConnectionParam = new PostgreSQLConnectionParam();
         postgreSqlConnectionParam.setJdbcUrl(jdbcUrl);
         postgreSqlConnectionParam.setAddress(address);
-        postgreSqlConnectionParam.setDatabase(postgreSqlParam.getDatabase());
-        postgreSqlConnectionParam.setUser(postgreSqlParam.getUserName());
-        postgreSqlConnectionParam.setPassword(PasswordUtils.encodePassword(postgreSqlParam.getPassword()));
         postgreSqlConnectionParam.setDriverClassName(getDataSourceDriver());
         postgreSqlConnectionParam.setValidationQuery(getValidationQuery());
         postgreSqlConnectionParam.setOther(transformOther(postgreSqlParam.getOther()));
-        postgreSqlConnectionParam.setProps(postgreSqlParam.getOther());
+        commonParamHandler(postgreSqlConnectionParam, postgreSqlParam);
 
         return postgreSqlConnectionParam;
     }

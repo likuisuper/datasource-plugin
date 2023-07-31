@@ -63,7 +63,7 @@ public class DataSourceClientProvider {
 
     /**
      * 获取连接
-     * @param spaceId 项目id
+     * @param spaceId 空间id
      * @param dbType 数据库类型
      * @param connectionParam 连接参数
      * @return Connection
@@ -78,7 +78,7 @@ public class DataSourceClientProvider {
 
     /**
      * 获取JdbcTemplate
-     * @param spaceId 项目id
+     * @param spaceId 空间id
      * @param dbType 数据库类型
      * @param connectionParam 连接参数
      * @return JdbcTemplate

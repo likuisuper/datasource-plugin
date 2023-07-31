@@ -31,6 +31,8 @@ public abstract class BaseDataSourceParamDTO implements Serializable {
 
     protected Boolean ssl;
 
+    protected Integer connectionTimeout;
+
     public Integer getId() {
         return id;
     }
@@ -109,6 +111,14 @@ public abstract class BaseDataSourceParamDTO implements Serializable {
 
     public void setSsl(Boolean ssl) {
         this.ssl = ssl;
+    }
+
+    public Integer getConnectionTimeout() {
+        return connectionTimeout;
+    }
+
+    public void setConnectionTimeout(Integer connectionTimeout) {
+        this.connectionTimeout = connectionTimeout;
     }
 
     public abstract DbType getType();

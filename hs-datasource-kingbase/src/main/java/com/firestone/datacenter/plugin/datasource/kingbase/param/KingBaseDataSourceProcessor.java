@@ -71,14 +71,11 @@ public class KingBaseDataSourceProcessor extends AbstractDataSourceProcessor {
 
         KingBaseConnectionParam kingBaseConnectionParam = new KingBaseConnectionParam();
         kingBaseConnectionParam.setJdbcUrl(jdbcUrl);
-        kingBaseConnectionParam.setDatabase(kingBaseDataSourceParamDTO.getDatabase());
         kingBaseConnectionParam.setAddress(address);
-        kingBaseConnectionParam.setUser(kingBaseDataSourceParamDTO.getUserName());
-        kingBaseConnectionParam.setPassword(kingBaseDataSourceParamDTO.getPassword());
         kingBaseConnectionParam.setDriverClassName(getDataSourceDriver());
         kingBaseConnectionParam.setValidationQuery(getValidationQuery());
         kingBaseConnectionParam.setOther(transformOther(kingBaseDataSourceParamDTO.getOther()));
-        kingBaseConnectionParam.setProps(kingBaseDataSourceParamDTO.getOther());
+        commonParamHandler(kingBaseConnectionParam,kingBaseDataSourceParamDTO);
 
         return kingBaseConnectionParam;
     }

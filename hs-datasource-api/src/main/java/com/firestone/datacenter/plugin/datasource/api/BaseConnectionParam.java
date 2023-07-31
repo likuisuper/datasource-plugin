@@ -27,6 +27,8 @@ public abstract class BaseConnectionParam implements ConnectionParam {
 
     protected String other;
 
+    protected Integer connectionTimeout;
+
     private Map<String, String> props = new HashMap<>();
 
     public String getUser() {
@@ -107,5 +109,13 @@ public abstract class BaseConnectionParam implements ConnectionParam {
 
     public void setProps(Map<String, String> props) {
         this.props = props;
+    }
+
+    public Integer getConnectionTimeout() {
+        return connectionTimeout;
+    }
+
+    public void setConnectionTimeout(Integer connectionTimeout) {
+        this.connectionTimeout = connectionTimeout;
     }
 }

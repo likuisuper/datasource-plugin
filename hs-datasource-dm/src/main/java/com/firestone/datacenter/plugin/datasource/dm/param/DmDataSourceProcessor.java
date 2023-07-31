@@ -73,15 +73,11 @@ public class DmDataSourceProcessor extends AbstractDataSourceProcessor {
 
         DmConnectionParam dmConnectionParam = new DmConnectionParam();
         dmConnectionParam.setJdbcUrl(address);
-        dmConnectionParam.setDatabase(dmDataSourceParamDTO.getDatabase());
         dmConnectionParam.setAddress(address);
-        dmConnectionParam.setUser(dmDataSourceParamDTO.getUserName());
-        dmConnectionParam.setPassword(dmDataSourceParamDTO.getPassword());
         dmConnectionParam.setDriverClassName(getDataSourceDriver());
         dmConnectionParam.setValidationQuery(getValidationQuery());
         dmConnectionParam.setOther(transformOther(dmDataSourceParamDTO.getOther()));
-        dmConnectionParam.setProps(dmDataSourceParamDTO.getOther());
-
+        commonParamHandler(dmConnectionParam, dmDataSourceParamDTO);
         return dmConnectionParam;
     }
 
