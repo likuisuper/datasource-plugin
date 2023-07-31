@@ -12,7 +12,9 @@ public enum DbType {
 
     ORACLE("oracle"),
 
-    POSTGRESQL("postgresql")
+    POSTGRESQL("postgresql"),
+
+    SQLSERVER("sqlserver")
     ;
     private final String code;
 

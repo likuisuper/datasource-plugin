@@ -21,6 +21,7 @@
         <module>hs-datasource-hive</module>
         <module>hs-datasource-oracle</module>
         <module>hs-datasource-postgresql</module>
+        <module>hs-datasource-sqlserver</module>
     </modules>
 
     <properties>
