@@ -29,7 +29,7 @@ public class CommonDataSourceClient implements DataSourceClient {
 
     protected final BaseConnectionParam baseConnectionParam;
 
-    protected DataSource dataSource;
+    protected HikariDataSource dataSource;
 
     protected JdbcTemplate jdbcTemplate;
 
@@ -86,7 +86,9 @@ public class CommonDataSourceClient implements DataSourceClient {
     @Override
     public void close() {
         log.info("do close dataSource {}.", baseConnectionParam.getDatabase());
-        this.dataSource = null;
+        try (HikariDataSource closedDatasource = dataSource) {
+
+        }
         this.jdbcTemplate = null;
     }
 
